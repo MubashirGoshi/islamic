@@ -1,0 +1,584 @@
+[
+  {
+    "arabic": "ٱلرَّحْمَـٰنُ",
+    "urdu": "بے حد رحم کرنے والا",
+    "english": "AR-RAHMAN",
+    "explanation": "He who wills goodness and mercy for all His creatures."
+  },
+  {
+    "arabic": "ٱلرَّحِيمُ",
+    "urdu": "ہمیشہ رحم کرنے والا",
+    "english": "AR-RAHEEM",
+    "explanation": "He who acts with extreme kindness."
+  },
+  {
+    "arabic": "ٱلْمَلِكُ",
+    "urdu": "حقیقی بادشاہ",
+    "english": "AL-MALIK",
+    "explanation": "The Sovereign Lord, The One with the complete Dominion, the One Whose Dominion is clear from imperfection."
+  },
+  {
+    "arabic": "ٱلْقُدُّوسُ",
+    "urdu": "نہایت مقدس",
+    "english": "AL-QUDDUS",
+    "explanation": "The Most Sacred, The Pure, The Most Perfect."
+  },
+  {
+    "arabic": "ٱلسَّلَامُ",
+    "urdu": "سلامتی دینے والا",
+    "english": "AS-SALAM",
+    "explanation": "The Source of Peace and Safety, The One free from imperfections."
+  },
+  {
+    "arabic": "ٱلْمُؤْمِنُ",
+    "urdu": "ایمان امن دینے والا",
+    "english": "AL-MU’MIN",
+    "explanation": "The One who gives Emaan and Security."
+  },
+  {
+    "arabic": "ٱلْمُهَيْمِنُ",
+    "urdu": "نگہبان",
+    "english": "AL-MUHAYMIN",
+    "explanation": "The Guardian, The Witness, The Overseer."
+  },
+  {
+    "arabic": "ٱلْعَزِيزُ",
+    "urdu": "نہایت غالب",
+    "english": "AL-AZIZ",
+    "explanation": "The All-Mighty."
+  },
+  {
+    "arabic": "ٱلْجَبَّارُ",
+    "urdu": "زبردست",
+    "english": "AL-JABBAR",
+    "explanation": "The Compeller, The Restorer."
+  },
+  {
+    "arabic": "ٱلْمُتَكَبِّرُ",
+    "urdu": "بڑائی والا",
+    "english": "AL-MUTAKABBIR",
+    "explanation": "The Supreme, The Majestic."
+  },
+  {
+    "arabic": "ٱلْخَالِقُ",
+    "urdu": "پیدا کرنے والا",
+    "english": "AL-KHAALIQ",
+    "explanation": "The Creator, the Maker."
+  },
+  {
+    "arabic": "ٱلْبَارِئُ",
+    "urdu": "عدم سے پیدا کرنے والا",
+    "english": "AL-BAARI",
+    "explanation": "The Evolver, The Fashioner, The Designer."
+  },
+  {
+    "arabic": "ٱلْمُصَوِّرُ",
+    "urdu": "صورت گری کرنے والا",
+    "english": "AL-MUSAWWIR",
+    "explanation": "The Flawless Shaper."
+  },
+  {
+    "arabic": "ٱلْغَفَّارُ",
+    "urdu": "بہت بخشنے والا",
+    "english": "AL-GHAFFAR",
+    "explanation": "The Great Forgiver."
+  },
+  {
+    "arabic": "ٱلْقَهَّارُ",
+    "urdu": "سب پر غالب",
+    "english": "AL-QAHHAR",
+    "explanation": "The All-Prevailing One."
+  },
+  {
+    "arabic": "ٱلْوَهَّابُ",
+    "urdu": "بہت عطا کرنے والا",
+    "english": "AL-WAHHAAB",
+    "explanation": "The Supreme Bestower."
+  },
+  {
+    "arabic": "ٱلرَّزَّاقُ",
+    "urdu": "بہت زیادہ رزق دینے والا",
+    "english": "AR-RAZZAAQ",
+    "explanation": "The Provider, the Sustainer."
+  },
+  {
+    "arabic": "ٱلْفَتَّاحُ",
+    "urdu": "کھولنے والا",
+    "english": "AL-FATTAAH",
+    "explanation": "The Supreme Solver."
+  },
+  {
+    "arabic": "ٱلْعَلِيمُ",
+    "urdu": "سب کچھ جاننے والا",
+    "english": "AL-‘ALEEM",
+    "explanation": "The All-Knowing."
+  },
+  {
+    "arabic": "ٱلْقَابِضُ",
+    "urdu": "قبض کرنے والا",
+    "english": "AL-QAABID",
+    "explanation": "The Withholder."
+  },
+  {
+    "arabic": "ٱلْبَاسِطُ",
+    "urdu": "کشادگی کرنے والا",
+    "english": "AL-BAASIT",
+    "explanation": "The Extender."
+  },
+  {
+    "arabic": "ٱلْخَافِضُ",
+    "urdu": "پست کرنے والا",
+    "english": "AL-KHAAFIDH",
+    "explanation": "The Reducer, the Abaser."
+  },
+  {
+    "arabic": "ٱلرَّافِعُ",
+    "urdu": "بلند کرنے والا",
+    "english": "AR-RAAFI’",
+    "explanation": "The Exalter, the Elevator."
+  },
+  {
+    "arabic": "ٱلْمُعِزُّ",
+    "urdu": "عزت دینے والا",
+    "english": "AL-MU’IZZ",
+    "explanation": "The Honourer, the Bestower."
+  },
+  {
+    "arabic": "ٱلْمُذِلُّ",
+    "urdu": "ذلت دینے والا",
+    "english": "AL-MUZIL",
+    "explanation": "The Dishonourer."
+  },
+  {
+    "arabic": "ٱلْحَكَمُ",
+    "urdu": "حاکم",
+    "english": "AL-HAKAM",
+    "explanation": "The Impartial Judge."
+  },
+  {
+    "arabic": "ٱلْعَدْلُ",
+    "urdu": "انصاف کرنے والا",
+    "english": "AL-‘ADL",
+    "explanation": "The Utterly Just."
+  },
+  {
+    "arabic": "ٱللَّطِيفُ",
+    "urdu": "نہایت مہربان",
+    "english": "AL-LATEEF",
+    "explanation": "The Subtle One, the Most Gentle."
+  },
+  {
+    "arabic": "ٱلْخَبِيرُ",
+    "urdu": "خبر رکھنے والا",
+    "english": "AL-KHABEER",
+    "explanation": "The All-Aware."
+  },
+  {
+    "arabic": "ٱلْحَلِيمُ",
+    "urdu": "نرمی کرنے والا",
+    "english": "AL-HALEEM",
+    "explanation": "The Most Forbearing."
+  },
+  {
+    "arabic": "ٱلْعَظِيمُ",
+    "urdu": "بہت عظمت والا",
+    "english": "AL-‘AZEEM",
+    "explanation": "The Magnificent, the Infinite."
+  },
+  {
+    "arabic": "ٱلْغَفُورُ",
+    "urdu": "بہت بخشنے والا",
+    "english": "AL-GHAFOOR",
+    "explanation": "The Great Forgiver."
+  },
+  {
+    "arabic": "ٱلشَّكُورُ",
+    "urdu": "قدردانی کرنے والا",
+    "english": "ASH-SHAKOOR",
+    "explanation": "The Most Appreciative."
+  },
+  {
+    "arabic": "ٱلْعَلِيُّ",
+    "urdu": "سب سے بلند",
+    "english": "AL-‘ALEE",
+    "explanation": "The Most High, the Exalted."
+  },
+  {
+    "arabic": "ٱلْكَبِيرُ",
+    "urdu": "سب سے بڑا",
+    "english": "AL-KABEER",
+    "explanation": "The Most Great."
+  },
+  {
+    "arabic": "ٱلْحَفِيظُ",
+    "urdu": "سب کی حفاظت کرنے والا",
+    "english": "AL-HAFEEDH",
+    "explanation": "The Preserver, the All-Heedful and All-Protecting."
+  },
+  {
+    "arabic": "ٱلْمُقِيتُ",
+    "urdu": "سب کو رزق دینے والا",
+    "english": "AL-MUQEET",
+    "explanation": "The Sustainer."
+  },
+  {
+    "arabic": "ٱلْحسِيبُ",
+    "urdu": "حساب لینے والا",
+    "english": "AL-HASEEB",
+    "explanation": "The Reckoner, the Sufficient."
+  },
+  {
+    "arabic": "ٱلْجَلِيلُ",
+    "urdu": "جلال والا",
+    "english": "AL-JALEEL",
+    "explanation": "The Majestic."
+  },
+  {
+    "arabic": "ٱلْكَرِيمُ",
+    "urdu": "نہایت کرم کرنے والا",
+    "english": "AL-KAREEM",
+    "explanation": "The Most Generous, the Most Esteemed."
+  },
+  {
+    "arabic": "ٱلرَّقِيبُ",
+    "urdu": "سب پر نگاہ رکھنے والا",
+    "english": "AR-RAQEEB",
+    "explanation": "The Watchful."
+  },
+  {
+    "arabic": "ٱلْمُجِيبُ",
+    "urdu": "دعا قبول کرنے والا",
+    "english": "AL-MUJEEB",
+    "explanation": "The Responsive One."
+  },
+  {
+    "arabic": "ٱلْوَاسِعُ",
+    "urdu": "سب سے زیادہ کشادگی والا",
+    "english": "AL-WAASI’",
+    "explanation": "The All-Encompassing, the Boundless."
+  },
+  {
+    "arabic": "ٱلْحَكِيمُ",
+    "urdu": "حکمت والا",
+    "english": "AL-HAKEEM",
+    "explanation": "The All-Wise."
+  },
+  {
+    "arabic": "ٱلْوَدُودُ",
+    "urdu": "محبت کرنے والا",
+    "english": "AL-WADUD",
+    "explanation": "The Most Loving."
+  },
+  {
+    "arabic": "ٱلْمَجِيدُ",
+    "urdu": "بہت شان والا",
+    "english": "AL-MAJEED",
+    "explanation": "The Glorious, the Most Honorable."
+  },
+  {
+    "arabic": "ٱلْبَاعِثُ",
+    "urdu": "مردوں کو زندہ کرنے والا",
+    "english": "AL-BA’ITH",
+    "explanation": "The Infuser of New Life."
+  },
+  {
+    "arabic": "ٱلشَّهِيدُ",
+    "urdu": "گواہ",
+    "english": "ASH-SHAHEED",
+    "explanation": "The All-and-Ever Witnessing."
+  },
+  {
+    "arabic": "ٱلْحَقُّ",
+    "urdu": "حقیقت",
+    "english": "AL-HAQQ",
+    "explanation": "The Absolute Truth."
+  },
+  {
+    "arabic": "ٱلْوَكِيلُ",
+    "urdu": "کام بنانے والا",
+    "english": "AL-WAKEEL",
+    "explanation": "The Trustee, the Disposer of Affairs."
+  },
+  {
+    "arabic": "ٱلْقَوِيُّ",
+    "urdu": "سب سے زیادہ قوت والا",
+    "english": "AL-QAWIYY",
+    "explanation": "The All-Strong."
+  },
+  {
+    "arabic": "ٱلْمَتِينُ",
+    "urdu": "مضبوط",
+    "english": "AL-MATEEN",
+    "explanation": "The Firm One."
+  },
+  {
+    "arabic": "ٱلْوَلِيُّ",
+    "urdu": "سب کا دوست",
+    "english": "AL-WALIYY",
+    "explanation": "The Sole-Authority."
+  },
+  {
+    "arabic": "ٱلْحَمِيدُ",
+    "urdu": "تعریف کے لائق",
+    "english": "AL-HAMEED",
+    "explanation": "The Praiseworthy."
+  },
+  {
+    "arabic": "ٱلْمُحْصِيُ",
+    "urdu": "گننے والا",
+    "english": "AL-MUHSEE",
+    "explanation": "The All-Enumerating, the Counter."
+  },
+  {
+    "arabic": "ٱلْمُبْدِئُ",
+    "urdu": "پہلی بار پیدا کرنے والا",
+    "english": "AL-MUBDI",
+    "explanation": "The Originator, the Initiator."
+  },
+  {
+    "arabic": "ٱلْمُعِيدُ",
+    "urdu": "دوبارہ زندہ کرنے والا",
+    "english": "AL-MUEED",
+    "explanation": "The Restorer, the Reinstater."
+  },
+  {
+    "arabic": "ٱلْمُحْيِي",
+    "urdu": "زندگی دینے والا",
+    "english": "AL-MUHYI",
+    "explanation": "The Giver of Life."
+  },
+  {
+    "arabic": "ٱلْمُمِيتُ",
+    "urdu": "موت دینے والا",
+    "english": "AL-MUMEET",
+    "explanation": "The Creator of Death."
+  },
+  {
+    "arabic": "ٱلْحَيُّ",
+    "urdu": "ہمیشہ زندہ",
+    "english": "AL-HAYY",
+    "explanation": "The Ever-Living."
+  },
+  {
+    "arabic": "ٱلْقَيُّومُ",
+    "urdu": "سب کو قائم رکھنے والا",
+    "english": "AL-QAYYOOM",
+    "explanation": "The Sustainer, the Self-Subsisting."
+  },
+  {
+    "arabic": "ٱلْوَاجِدُ",
+    "urdu": "سب کچھ پانے والا",
+    "english": "AL-WAAJID",
+    "explanation": "The Perceiver."
+  },
+  {
+    "arabic": "ٱلْمَاجِدُ",
+    "urdu": "بہت بزرگی والا",
+    "english": "AL-MAAJID",
+    "explanation": "The Glorious, the Most Honorable."
+  },
+  {
+    "arabic": "ٱلْواحِدُ",
+    "urdu": "اکیلا",
+    "english": "AL-WAAHID",
+    "explanation": "The Only One."
+  },
+  {
+    "arabic": "ٱلْاَحَدُ",
+    "urdu": "ایک",
+    "english": "AL-AHAD",
+    "explanation": "The Sole One."
+  },
+  {
+    "arabic": "ٱلصَّمَدُ",
+    "urdu": "بے نیاز",
+    "english": "AS-SAMAD",
+    "explanation": "The Self-Sufficient, the Impregnable."
+  },
+  {
+    "arabic": "ٱلْقَادِرُ",
+    "urdu": "قدرت والا",
+    "english": "AL-QADEER",
+    "explanation": "The Omnipotent One."
+  },
+  {
+    "arabic": "ٱلْمُقْتَدِرُ",
+    "urdu": "سب پر قدرت رکھنے والا",
+    "english": "AL-MUQTADIR",
+    "explanation": "The Creator of All Power."
+  },
+  {
+    "arabic": "ٱلْمُقَدِّمُ",
+    "urdu": "آگے بڑھانے والا",
+    "english": "AL-MUQADDIM",
+    "explanation": "The Expediter, He who brings forward."
+  },
+  {
+    "arabic": "ٱلْمُؤَخِّرُ",
+    "urdu": "پیچھے کرنے والا",
+    "english": "AL-MU’AKHKHIR",
+    "explanation": "The Delayer, He who puts far away."
+  },
+  {
+    "arabic": "ٱلأوَّلُ",
+    "urdu": "سب سے پہلا",
+    "english": "AL-AWWAL",
+    "explanation": "The First, the Beginning-less."
+  },
+  {
+    "arabic": "ٱلْآخِرُ",
+    "urdu": "سب کے بعد باقی رہنے والا",
+    "english": "AL-AAKHIR",
+    "explanation": "The Last, the Endless."
+  },
+  {
+    "arabic": "ٱلظَّاهِرُ",
+    "urdu": "ظاہر اور نمایاں",
+    "english": "AZ-ZAHIR",
+    "explanation": "The Manifest, the Evident."
+  },
+  {
+    "arabic": "ٱلْبَاطِنُ",
+    "urdu": "چھپی ہوئی حقیقت",
+    "english": "AL-BAATIN",
+    "explanation": "The Hidden One, Knower of the Hidden."
+  },
+  {
+    "arabic": "ٱلْوَالِي",
+    "urdu": "سب کا نگہبان",
+    "english": "AL-WAALI",
+    "explanation": "The Sole Governor."
+  },
+  {
+    "arabic": "ٱلْمُتَعَالِي",
+    "urdu": "بہت بلند",
+    "english": "AL-MUTA’ALI",
+    "explanation": "The Self Exalted."
+  },
+  {
+    "arabic": "ٱلْبَرُّ",
+    "urdu": "بہت نیکی کرنے والا",
+    "english": "AL-BARR",
+    "explanation": "The Source of All Goodness."
+  },
+  {
+    "arabic": "ٱلتَّوَابُ",
+    "urdu": "توبہ قبول کرنے والا",
+    "english": "AT-TAWWAB",
+    "explanation": "The Ever-Accepter of Repentance."
+  },
+  {
+    "arabic": "ٱلْمُنْتَقِمُ",
+    "urdu": "بدلہ لینے والا",
+    "english": "AL-MUNTAQIM",
+    "explanation": "The Avenger."
+  },
+  {
+    "arabic": "ٱلْعَفُوُ",
+    "urdu": "معاف کرنے والا",
+    "english": "AL-‘AFUWW",
+    "explanation": "The Pardoner."
+  },
+  {
+    "arabic": "ٱلرَّؤُوفُ",
+    "urdu": "نہایت مہربان",
+    "english": "AR-RA’OOF",
+    "explanation": "The Most Kind."
+  },
+  {
+    "arabic": "مَالِكُ ٱلْمُلْكُ",
+    "urdu": "بادشاہوں کا مالک",
+    "english": "MAALIK-UL-MULK",
+    "explanation": "Master of the Kingdom, Owner of the Dominion."
+  },
+  {
+    "arabic": "ذُوالْجَلَالِ وَالإكْرَامِ",
+    "urdu": "جلال اور بزرگی والا",
+    "english": "DHUL-JALAALI WAL-IKRAAM",
+    "explanation": "Possessor of Glory and Honour, Lord of Glory and Generosity."
+  },
+  {
+    "arabic": "ٱلْمُقْسِطُ",
+    "urdu": "انصاف کرنے والا",
+    "english": "AL-MUQSIT",
+    "explanation": "The Just One."
+  },
+  {
+    "arabic": "ٱلْجَامِعُ",
+    "urdu": "سب کو جمع کرنے والا",
+    "english": "AL-JAAMI’",
+    "explanation": "The Gatherer, the Uniter."
+  },
+  {
+    "arabic": "ٱلْغَنيُّ",
+    "urdu": "بے نیاز",
+    "english": "AL-GHANIYY",
+    "explanation": "The Self-Sufficient, the Wealthy."
+  },
+  {
+    "arabic": "ٱلْمُغْنِيُّ",
+    "urdu": "ضرورت پوری کرنے والا",
+    "english": "AL-MUGHNI",
+    "explanation": "The Enricher."
+  },
+  {
+    "arabic": "ٱلْمَانِعُ",
+    "urdu": "روکنے والا",
+    "english": "AL-MANI’",
+    "explanation": "The Withholder."
+  },
+  {
+    "arabic": "ٱلضَّارَّ",
+    "urdu": "نقصان دینے والا",
+    "english": "AD-DHARR",
+    "explanation": "The Distresser."
+  },
+  {
+    "arabic": "ٱلْنَّافِعُ",
+    "urdu": "فائدہ پہنچانے والا",
+    "english": "AN-NAFI’",
+    "explanation": "The Propitious, the Benefactor."
+  },
+  {
+    "arabic": "ٱلْنُّورُ",
+    "urdu": "روشنی دینے والا",
+    "english": "AN-NUR",
+    "explanation": "The Light."
+  },
+  {
+    "arabic": "ٱلْهَادِي",
+    "urdu": "ہدایت دینے والا",
+    "english": "AL-HAADI",
+    "explanation": "The Guide."
+  },
+  {
+    "arabic": "ٱلْبَدِيعُ",
+    "urdu": "انوکھا پیدا کرنے والا",
+    "english": "AL-BADEE’",
+    "explanation": "The Incomparable Originator."
+  },
+  {
+    "arabic": "ٱلْبَاقِي",
+    "urdu": "ہمیشہ باقی رہنے والا",
+    "english": "AL-BAAQI",
+    "explanation": "The Ever-Surviving."
+  },
+  {
+    "arabic": "ٱلْوَارِثُ",
+    "urdu": "سب کا وارث",
+    "english": "AL-WAARITH",
+    "explanation": "The Inheritor, the Heir."
+  },
+  {
+    "arabic": "ٱلرَّشِيدُ",
+    "urdu": "سیدھا راستہ دکھانے والا",
+    "english": "AR-RASHEED",
+    "explanation": "The Guide, Infallible Teacher, and Knower."
+  },
+  {
+    "arabic": "ٱلصَّبُورُ",
+    "urdu": "بہت صبر کرنے والا",
+    "english": "AS-SABOOR",
+    "explanation": "The Extensively Enduring One."
+  }
+]

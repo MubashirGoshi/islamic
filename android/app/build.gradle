@@ -1,0 +1,26 @@
+buildscript {
+    ext.kotlin_version = '1.9.22' // ✅ Latest stable Kotlin version
+
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal() // ✅ Added for better plugin resolution
+    }
+
+    dependencies {
+        classpath "com.android.tools.build:gradle:8.2.0" // ✅ Latest AGP version
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
+        classpath 'com.google.gms:google-services:4.4.2' // ✅ Firebase services
+    }
+}
+
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}

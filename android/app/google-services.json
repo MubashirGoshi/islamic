@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "79727030353",
+    "project_id": "islam-518b5",
+    "storage_bucket": "islam-518b5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:79727030353:android:e27b69be51a5de13408870",
+        "android_client_info": {
+          "package_name": "com.example.islam"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfAJCQ37xpsRg46p3QJ_3GprWDv3fQ4qs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
